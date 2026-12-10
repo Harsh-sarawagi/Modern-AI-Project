@@ -25,6 +25,6 @@
 - Inference `generation.py`: cells 4 and 11, plus explicit setup mirroring cell 2.
 - Inference `benchmarking.py`: cell 14.
 
-Original experiment invocation, diagnostics, plotting and correctness checks remain in the complete notebooks. No notebook path or import needed changing because its self-contained relative-path behavior was preserved. Nothing in the original source folders was removed. Export/push only the `cs778-rl-and-llm-alignment/` directory as the portfolio repository; it does not include the parent workspace or local virtual environment. No Git commit, remote creation or publication was performed.
+Original experiment invocation, diagnostics, plotting and correctness checks remain in the complete notebooks. No notebook path or import needed changing because its self-contained relative-path behavior was preserved. Nothing in the original source folders was removed. The portfolio files now live directly at the Git repository root; original assignment folders, local archives and virtual environments remain outside the tracked project. Moving the portfolio to the root preserves the existing repository, remote, branch and commit history.
 
 The PDFs are archived, not used to invent additional results or inferred implementation details. All numerical tables in READMEs come from notebook outputs. Refer to `verification.json` for the checks performed during organization and explicit verification limits.
