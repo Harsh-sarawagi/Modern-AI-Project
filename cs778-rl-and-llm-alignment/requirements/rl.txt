@@ -1,0 +1,9 @@
+# Original exact package versions were not recorded. Not a lockfile.
+gymnasium[mujoco]
+torch
+numpy
+pandas
+matplotlib
+imageio
+imageio-ffmpeg
+tqdm

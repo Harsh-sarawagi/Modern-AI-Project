@@ -1,0 +1,35 @@
+# Local environments, caches, editor and operating-system files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.huggingface/
+.HF_HOME/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Downloads, private data, models and resumable training state
+datasets/
+data/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.zip
+*.log
+tmp/
+temp/
+# New notebook/module runs stay separate from preserved submission artifacts
+cs778_outputs/

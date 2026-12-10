@@ -1,0 +1,134 @@
+[
+  {
+    "source": "230448_CS778_assignment/230448_CS778_assignment.ipynb",
+    "destination": "01_reinforcement_learning/notebooks/policy_gradient_comparison.ipynb",
+    "bytes": 1001546,
+    "sha256": "12825101f63b784658fd09f23bf1e0ee4c737bce2f003ea867503dae8ca4b848"
+  },
+  {
+    "source": "assignment778_2/230448_cs778_assignment2.ipynb",
+    "destination": "02_transformer_inference/notebooks/parallel_generation.ipynb",
+    "bytes": 21704,
+    "sha256": "80826355b9d0a420944ae65ceda2e74c6b1a214719cfc240ad7e607b3adce460"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/ppo_HalfCheetah-v4_episode_length_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/ppo_HalfCheetah-v4_episode_length_vs_steps.png",
+    "bytes": 41360,
+    "sha256": "9dea6af6eedb9faba0ce94048790eec008463ec7e9b4d56234b3dd88bf5eaf59"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/ppo_HalfCheetah-v4_return_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/ppo_HalfCheetah-v4_return_vs_steps.png",
+    "bytes": 80435,
+    "sha256": "b215b9b34bd3c99a8c00fa8bfc887da4dc379d9d9b5f614226ff5813506d3189"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/ppo_Walker2d-v4_episode_length_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/ppo_Walker2d-v4_episode_length_vs_steps.png",
+    "bytes": 126943,
+    "sha256": "25d158e37a303d7c0d24b5cc96f24d5c6bcf9fac6cafdb03869edc9fdb4164c0"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/ppo_Walker2d-v4_return_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/ppo_Walker2d-v4_return_vs_steps.png",
+    "bytes": 117404,
+    "sha256": "5631435b2b26b5cf3efc489d271ca926c31e78b6622f4c0c41b0c95ea7ce5c3c"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/TRPO_HalfCheetah-v4_episode_length_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/TRPO_HalfCheetah-v4_episode_length_vs_steps.png",
+    "bytes": 34609,
+    "sha256": "61a18f5401313fbbd280ba8e07f3d043dcde2300ae7ad3f4cd715ad96d61256e"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/TRPO_HalfCheetah-v4_return_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/TRPO_HalfCheetah-v4_return_vs_steps.png",
+    "bytes": 103898,
+    "sha256": "8e398bcec80ea0ba70d39abf02be45f995f5edc9c9408d23a7dd630d5cd948fe"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/TRPO_Walker2d-v4_episode_length_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/TRPO_Walker2d-v4_episode_length_vs_steps.png",
+    "bytes": 132555,
+    "sha256": "8bbe67ea18fce723e89c28369745704378a93cf07061a924c8faa9ed8850a895"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/TRPO_Walker2d-v4_return_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/TRPO_Walker2d-v4_return_vs_steps.png",
+    "bytes": 149169,
+    "sha256": "1a483dfcb969ffb60b7d6827d1854f3d88ff2c13c826d3573e935bb035c6ac9e"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/vpg_HalfCheetah-v4_episode_length_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/vpg_HalfCheetah-v4_episode_length_vs_steps.png",
+    "bytes": 42398,
+    "sha256": "bc2142c90dfb0317567989fab44e98150774dee83d781395207abb1f1682847b"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/vpg_HalfCheetah-v4_return_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/vpg_HalfCheetah-v4_return_vs_steps.png",
+    "bytes": 99847,
+    "sha256": "0d65933efe65fe259fa47ebb72dd89e653a4faca472f3d2f350010e5cdaad04c"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/vpg_Walker2d-v4_episode_length_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/vpg_Walker2d-v4_episode_length_vs_steps.png",
+    "bytes": 107049,
+    "sha256": "58f7144f8f5bd5720c69b3e4b516a1236543346f1903138a4a5cd963b204005b"
+  },
+  {
+    "source": "230448_CS778_assignment/Plots/vpg_Walker2d-v4_return_vs_steps.png",
+    "destination": "01_reinforcement_learning/results/plots/vpg_Walker2d-v4_return_vs_steps.png",
+    "bytes": 104504,
+    "sha256": "5765854f16e42604da8c36ec787fd35c519e4e5e91375a78e307cfb217e121e5"
+  },
+  {
+    "source": "230448_CS778_assignment/videos/230448_CS778_PPO_HalfCheetah-v4.mp4",
+    "destination": "01_reinforcement_learning/results/videos/230448_CS778_PPO_HalfCheetah-v4.mp4",
+    "bytes": 682681,
+    "sha256": "1def23dcf0dca68221e24dfaac08d99c531d7f559eb6f0b4dc9b611e526e5948"
+  },
+  {
+    "source": "230448_CS778_assignment/videos/230448_CS778_PPO_Walker2d-v4.mp4",
+    "destination": "01_reinforcement_learning/results/videos/230448_CS778_PPO_Walker2d-v4.mp4",
+    "bytes": 317216,
+    "sha256": "0025b36811ea1c5286dd918068dd2b68b894170c8cc9fdd29a7a1e666e094697"
+  },
+  {
+    "source": "230448_CS778_assignment/videos/230448_CS778_TRPO_HalfCheetah-v4.mp4",
+    "destination": "01_reinforcement_learning/results/videos/230448_CS778_TRPO_HalfCheetah-v4.mp4",
+    "bytes": 642383,
+    "sha256": "52e01bb723ac0b783ddd163a37f444e3173b86ea2d534b8c2b60b784886e68e6"
+  },
+  {
+    "source": "230448_CS778_assignment/videos/230448_CS778_TRPO_Walker2d-v4.mp4",
+    "destination": "01_reinforcement_learning/results/videos/230448_CS778_TRPO_Walker2d-v4.mp4",
+    "bytes": 159023,
+    "sha256": "3f815c54116551f3782510578badfa86eab7d16331b41d1b35aef8f6729b8fef"
+  },
+  {
+    "source": "230448_CS778_assignment/videos/230448_CS778_VPG_HalfCheetah-v4.mp4",
+    "destination": "01_reinforcement_learning/results/videos/230448_CS778_VPG_HalfCheetah-v4.mp4",
+    "bytes": 917580,
+    "sha256": "c02886f44ead1e932dcac67c2a4d1d509ab74374a8e1b2f8d278f5650ba92673"
+  },
+  {
+    "source": "230448_CS778_assignment/videos/230448_CS778_VPG_Walker2d-v4.mp4",
+    "destination": "01_reinforcement_learning/results/videos/230448_CS778_VPG_Walker2d-v4.mp4",
+    "bytes": 311850,
+    "sha256": "cd11b1ab9a33732b02e4ec1d6a09aad5e021da8dcafc0b6ea5fafb15cc72a272"
+  },
+  {
+    "source": "230448_CS778_assignment/230448_CS778_report.pdf",
+    "destination": "docs/original_rl_report.pdf",
+    "bytes": 1270071,
+    "sha256": "9de9cf1795269da4c822133800143bef2a83fedf9f5a432c161a409ca2b266ae"
+  },
+  {
+    "source": "assignment778_2/230448_cs778_assignment2_task3.pdf",
+    "destination": "docs/original_inference_task3.pdf",
+    "bytes": 430923,
+    "sha256": "e9a9383aded9e77db39b38b04588db1acdc2cf2329d1f714e475fe600baa2f0e"
+  }
+]

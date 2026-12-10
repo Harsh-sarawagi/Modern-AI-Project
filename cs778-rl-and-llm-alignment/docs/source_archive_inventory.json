@@ -1,0 +1,205 @@
+[
+  {
+    "archive": "230448_CS778_assignment.zip",
+    "entries": [
+      {
+        "name": "230448_CS778_assignment/",
+        "bytes": 0
+      },
+      {
+        "name": "230448_CS778_assignment/230448_CS778_assignment.ipynb",
+        "bytes": 1001546
+      },
+      {
+        "name": "230448_CS778_assignment/230448_CS778_report.pdf",
+        "bytes": 1270071
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/",
+        "bytes": 0
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/ppo_HalfCheetah-v4_episode_length_vs_steps.png",
+        "bytes": 41360
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/ppo_HalfCheetah-v4_return_vs_steps.png",
+        "bytes": 80435
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/ppo_Walker2d-v4_episode_length_vs_steps.png",
+        "bytes": 126943
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/ppo_Walker2d-v4_return_vs_steps.png",
+        "bytes": 117404
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/TRPO_HalfCheetah-v4_episode_length_vs_steps.png",
+        "bytes": 34609
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/TRPO_HalfCheetah-v4_return_vs_steps.png",
+        "bytes": 103898
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/TRPO_Walker2d-v4_episode_length_vs_steps.png",
+        "bytes": 132555
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/TRPO_Walker2d-v4_return_vs_steps.png",
+        "bytes": 149169
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/vpg_HalfCheetah-v4_episode_length_vs_steps.png",
+        "bytes": 42398
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/vpg_HalfCheetah-v4_return_vs_steps.png",
+        "bytes": 99847
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/vpg_Walker2d-v4_episode_length_vs_steps.png",
+        "bytes": 107049
+      },
+      {
+        "name": "230448_CS778_assignment/Plots/vpg_Walker2d-v4_return_vs_steps.png",
+        "bytes": 104504
+      },
+      {
+        "name": "230448_CS778_assignment/videos/",
+        "bytes": 0
+      },
+      {
+        "name": "230448_CS778_assignment/videos/230448_CS778_PPO_HalfCheetah-v4.mp4",
+        "bytes": 682681
+      },
+      {
+        "name": "230448_CS778_assignment/videos/230448_CS778_PPO_Walker2d-v4.mp4",
+        "bytes": 317216
+      },
+      {
+        "name": "230448_CS778_assignment/videos/230448_CS778_TRPO_HalfCheetah-v4.mp4",
+        "bytes": 642383
+      },
+      {
+        "name": "230448_CS778_assignment/videos/230448_CS778_TRPO_Walker2d-v4.mp4",
+        "bytes": 159023
+      },
+      {
+        "name": "230448_CS778_assignment/videos/230448_CS778_VPG_HalfCheetah-v4.mp4",
+        "bytes": 917580
+      },
+      {
+        "name": "230448_CS778_assignment/videos/230448_CS778_VPG_Walker2d-v4.mp4",
+        "bytes": 311850
+      }
+    ]
+  },
+  {
+    "archive": "230448_CS778_assignment/230448_CS778_Assignment.zip",
+    "entries": [
+      {
+        "name": "Plots/",
+        "bytes": 0
+      },
+      {
+        "name": "Plots/ppo_HalfCheetah-v4_episode_length_vs_steps.png",
+        "bytes": 41360
+      },
+      {
+        "name": "Plots/ppo_HalfCheetah-v4_return_vs_steps.png",
+        "bytes": 80435
+      },
+      {
+        "name": "Plots/ppo_Walker2d-v4_episode_length_vs_steps.png",
+        "bytes": 126943
+      },
+      {
+        "name": "Plots/ppo_Walker2d-v4_return_vs_steps.png",
+        "bytes": 117404
+      },
+      {
+        "name": "Plots/TRPO_HalfCheetah-v4_episode_length_vs_steps.png",
+        "bytes": 34609
+      },
+      {
+        "name": "Plots/TRPO_HalfCheetah-v4_return_vs_steps.png",
+        "bytes": 103898
+      },
+      {
+        "name": "Plots/TRPO_Walker2d-v4_episode_length_vs_steps.png",
+        "bytes": 132555
+      },
+      {
+        "name": "Plots/TRPO_Walker2d-v4_return_vs_steps.png",
+        "bytes": 149169
+      },
+      {
+        "name": "Plots/vpg_HalfCheetah-v4_episode_length_vs_steps.png",
+        "bytes": 42398
+      },
+      {
+        "name": "Plots/vpg_HalfCheetah-v4_return_vs_steps.png",
+        "bytes": 99847
+      },
+      {
+        "name": "Plots/vpg_Walker2d-v4_episode_length_vs_steps.png",
+        "bytes": 107049
+      },
+      {
+        "name": "Plots/vpg_Walker2d-v4_return_vs_steps.png",
+        "bytes": 104504
+      },
+      {
+        "name": "videos/",
+        "bytes": 0
+      },
+      {
+        "name": "videos/230448_CS778_PPO_HalfCheetah-v4.mp4",
+        "bytes": 682681
+      },
+      {
+        "name": "videos/230448_CS778_PPO_Walker2d-v4.mp4",
+        "bytes": 317216
+      },
+      {
+        "name": "videos/230448_CS778_TRPO_HalfCheetah-v4.mp4",
+        "bytes": 642383
+      },
+      {
+        "name": "videos/230448_CS778_TRPO_Walker2d-v4.mp4",
+        "bytes": 159023
+      },
+      {
+        "name": "videos/230448_CS778_VPG_HalfCheetah-v4.mp4",
+        "bytes": 917580
+      },
+      {
+        "name": "videos/230448_CS778_VPG_Walker2d-v4.mp4",
+        "bytes": 311850
+      },
+      {
+        "name": "230448_CS778_assignment.ipynb",
+        "bytes": 1001546
+      },
+      {
+        "name": "230448_CS778_report.pdf",
+        "bytes": 1270071
+      }
+    ]
+  },
+  {
+    "archive": "assignment778_2/230448_cs778_assignment2.zip",
+    "entries": [
+      {
+        "name": "230448_cs778_assignment2.ipynb",
+        "bytes": 21704
+      },
+      {
+        "name": "230448_cs778_assignment2_task3.pdf",
+        "bytes": 430923
+      }
+    ]
+  }
+]

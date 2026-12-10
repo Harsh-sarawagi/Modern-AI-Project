@@ -1,0 +1,4 @@
+experiment,seconds,runs,warmup,source_cell,batch_prompts,max_new_tokens,device,dtype,provenance
+batched_cache_on,66.87,2,True,16,4,128,CPU,float32,transcribed rounded saved output; no rerun
+batched_cache_off,929.57,1,False,17,4,128,CPU,float32,transcribed rounded saved output; no rerun
+sequential_cache_on,76.89,2,True,20,4,128,CPU,float32,transcribed rounded saved output; no rerun

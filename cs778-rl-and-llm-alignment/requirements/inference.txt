@@ -1,0 +1,3 @@
+# Original exact package versions were not recorded. Not a lockfile.
+torch
+transformers
