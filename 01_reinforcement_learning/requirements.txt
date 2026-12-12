@@ -1,0 +1,13 @@
+# Direct notebook dependencies from the verified final environment (Python 3.13.5).
+# Install CUDA PyTorch first using the README command when training on the RTX 3050.
+torch==2.11.0
+gymnasium==1.4.0
+mujoco==4.1.0
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+pillow==13.0.0
+ipython==9.19.1
+ipykernel==7.4.0

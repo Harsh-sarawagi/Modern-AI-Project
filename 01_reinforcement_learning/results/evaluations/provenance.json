@@ -1,0 +1,328 @@
+{
+  "implementation": "cs778_final_latent_actions_v1",
+  "config": {
+    "environments": [
+      "HalfCheetah-v4",
+      "Walker2d-v4"
+    ],
+    "algorithms": [
+      "VPG",
+      "PPO",
+      "TRPO"
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "total_steps": 1000000,
+    "rollout_steps": 2048,
+    "hidden_size": 64,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0003,
+    "value_learning_rate": 0.001,
+    "value_epochs": 10,
+    "minibatch_size": 64,
+    "ppo_epochs": 10,
+    "ppo_clip_ratio": 0.2,
+    "ppo_target_kl": 0.01,
+    "trpo_max_kl": 0.01,
+    "trpo_cg_iterations": 10,
+    "trpo_cg_damping": 0.1,
+    "trpo_backtrack_coeff": 0.8,
+    "trpo_backtrack_steps": 10,
+    "max_grad_norm": 0.5,
+    "evaluation_episodes": 5,
+    "evaluation_seed": 20000,
+    "checkpoint_interval": 100000,
+    "video_seconds": 8.0,
+    "video_fps": 20,
+    "video_width": 960,
+    "video_height": 540
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda_build": "12.8",
+    "gymnasium": "1.4.0",
+    "mujoco": "4.1.0",
+    "numpy": "2.5.5",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "cuda_peak_memory_bytes": 8552960
+  },
+  "completed_runs": [
+    {
+      "status": "completed",
+      "algorithm": "VPG",
+      "environment": "HalfCheetah-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 631.0581244764998,
+      "std_evaluation_return": 98.11120626311089,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "VPG_HalfCheetah-v4_seed0_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "VPG",
+      "environment": "HalfCheetah-v4",
+      "seed": 1,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 730.9200777839726,
+      "std_evaluation_return": 19.41201264237328,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "VPG_HalfCheetah-v4_seed1_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "VPG",
+      "environment": "Walker2d-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 249.51707023297658,
+      "std_evaluation_return": 1.2301916552798402,
+      "mean_episode_length": 132.8,
+      "checkpoint": "VPG_Walker2d-v4_seed0_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "VPG",
+      "environment": "Walker2d-v4",
+      "seed": 1,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 248.71494903912168,
+      "std_evaluation_return": 2.41010667732023,
+      "mean_episode_length": 132.2,
+      "checkpoint": "VPG_Walker2d-v4_seed1_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "PPO",
+      "environment": "HalfCheetah-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 1420.7747699246959,
+      "std_evaluation_return": 38.21285621312063,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "PPO_HalfCheetah-v4_seed0_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "PPO",
+      "environment": "HalfCheetah-v4",
+      "seed": 1,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 2317.055602376036,
+      "std_evaluation_return": 77.30214032100585,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "PPO_HalfCheetah-v4_seed1_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "PPO",
+      "environment": "Walker2d-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 3511.9483423964293,
+      "std_evaluation_return": 22.039965372926716,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "PPO_Walker2d-v4_seed0_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "PPO",
+      "environment": "Walker2d-v4",
+      "seed": 1,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 3277.394095849698,
+      "std_evaluation_return": 14.76398544862117,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "PPO_Walker2d-v4_seed1_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "TRPO",
+      "environment": "HalfCheetah-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 1431.917151705217,
+      "std_evaluation_return": 73.39815449903695,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "TRPO_HalfCheetah-v4_seed0_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "TRPO",
+      "environment": "HalfCheetah-v4",
+      "seed": 1,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 2232.1885143520512,
+      "std_evaluation_return": 111.3776987474803,
+      "mean_episode_length": 1000.0,
+      "checkpoint": "TRPO_HalfCheetah-v4_seed1_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "TRPO",
+      "environment": "Walker2d-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 440.07636552759686,
+      "std_evaluation_return": 26.023911366593182,
+      "mean_episode_length": 196.0,
+      "checkpoint": "TRPO_Walker2d-v4_seed0_step1000000.pt"
+    },
+    {
+      "status": "completed",
+      "algorithm": "TRPO",
+      "environment": "Walker2d-v4",
+      "seed": 1,
+      "training_steps": 1000000,
+      "mean_evaluation_return": 1262.4289198991187,
+      "std_evaluation_return": 466.8550525892623,
+      "mean_episode_length": 539.6,
+      "checkpoint": "TRPO_Walker2d-v4_seed1_step1000000.pt"
+    }
+  ],
+  "video_selection": "Seed 0 for every algorithm/environment; deterministic actions; new corrected 1M-step CUDA checkpoints only.",
+  "videos": [
+    {
+      "algorithm": "VPG",
+      "environment": "HalfCheetah-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "frames": 200,
+      "unique_frames": 200,
+      "fps": 20.0,
+      "width": 960,
+      "height": 540,
+      "playback_seconds": 10.0,
+      "reset_seeds": [
+        20000
+      ],
+      "checkpoint_sha256": "5096bfb01906f97c23077b23ecba7a86908b697223c1898f0b2293d2ade4b149",
+      "sha256": "4b91cad5019a38dfcc4a76a6f0bfc3fbb980c4bbcc921daf6b6a9060996c1555",
+      "file": "../videos/VPG_HalfCheetah.mp4",
+      "checkpoint": "VPG_HalfCheetah-v4_seed0_step1000000.pt",
+      "camera": "side-following; decoded representative frames visually reviewed"
+    },
+    {
+      "algorithm": "VPG",
+      "environment": "Walker2d-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "frames": 200,
+      "unique_frames": 200,
+      "fps": 20.0,
+      "width": 960,
+      "height": 540,
+      "playback_seconds": 10.0,
+      "reset_seeds": [
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009
+      ],
+      "checkpoint_sha256": "5aecbd6e697bd608ce79887c9047217267359b3b075a67ce71c6f97210c660a9",
+      "sha256": "40a0c137c36baeebb70729b56cb4710a207f0bd082cd8fd9a746b19e2677630e",
+      "file": "../videos/VPG_Walker2d.mp4",
+      "checkpoint": "VPG_Walker2d-v4_seed0_step1000000.pt",
+      "camera": "side-following; decoded representative frames visually reviewed"
+    },
+    {
+      "algorithm": "PPO",
+      "environment": "HalfCheetah-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "frames": 200,
+      "unique_frames": 200,
+      "fps": 20.0,
+      "width": 960,
+      "height": 540,
+      "playback_seconds": 10.0,
+      "reset_seeds": [
+        20000
+      ],
+      "checkpoint_sha256": "ad6cbfe620bcc3e188e30b8c1838bd0c1a8a6a8cd123a14712b8228fc1c68f5a",
+      "sha256": "5f5984e2d89865c9cbee8a451cf847787f59a63ab15bbc8e4968e3b20001823a",
+      "file": "../videos/PPO_HalfCheetah.mp4",
+      "checkpoint": "PPO_HalfCheetah-v4_seed0_step1000000.pt",
+      "camera": "side-following; decoded representative frames visually reviewed"
+    },
+    {
+      "algorithm": "PPO",
+      "environment": "Walker2d-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "frames": 200,
+      "unique_frames": 200,
+      "fps": 20.0,
+      "width": 960,
+      "height": 540,
+      "playback_seconds": 10.0,
+      "reset_seeds": [
+        20000,
+        20001
+      ],
+      "checkpoint_sha256": "e4225984cea9fd44f104f7cf37ca1e83abd2f55bc51f044442e604905ec4bd91",
+      "sha256": "5d035ac004ffd2b41714a384137d03744bb2f75562aa17d0317cf2ee3d8afb3d",
+      "file": "../videos/PPO_Walker2d.mp4",
+      "checkpoint": "PPO_Walker2d-v4_seed0_step1000000.pt",
+      "camera": "side-following; decoded representative frames visually reviewed"
+    },
+    {
+      "algorithm": "TRPO",
+      "environment": "HalfCheetah-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "frames": 200,
+      "unique_frames": 200,
+      "fps": 20.0,
+      "width": 960,
+      "height": 540,
+      "playback_seconds": 10.0,
+      "reset_seeds": [
+        20000
+      ],
+      "checkpoint_sha256": "377fb4dda12b020848f0d286d7f9da7a004bed7244daafa4986b7e70e0ee4327",
+      "sha256": "8f664f04d3f2a230e4209edf9463b2c720822230bdd53688f964be8e53a2e73a",
+      "file": "../videos/TRPO_HalfCheetah.mp4",
+      "checkpoint": "TRPO_HalfCheetah-v4_seed0_step1000000.pt",
+      "camera": "side-following; decoded representative frames visually reviewed"
+    },
+    {
+      "algorithm": "TRPO",
+      "environment": "Walker2d-v4",
+      "seed": 0,
+      "training_steps": 1000000,
+      "frames": 200,
+      "unique_frames": 200,
+      "fps": 20.0,
+      "width": 960,
+      "height": 540,
+      "playback_seconds": 10.0,
+      "reset_seeds": [
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006
+      ],
+      "checkpoint_sha256": "ad617fe00a8718d956dd1694f6dd2cd30d1a5e981b606df5a4099b9f71e4cc5b",
+      "sha256": "856828dd34857b083ad48c18cda3318e7c7470c40ed2950a5086de610e833193",
+      "file": "../videos/TRPO_Walker2d.mp4",
+      "checkpoint": "TRPO_Walker2d-v4_seed0_step1000000.pt",
+      "camera": "side-following; decoded representative frames visually reviewed"
+    }
+  ]
+}

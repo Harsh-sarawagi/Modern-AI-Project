@@ -1,0 +1,6 @@
+evaluation_episode,evaluation_seed,evaluation_return,episode_length,algorithm,environment,seed,steps
+0,20000,506.8664922065421,1000,VPG,HalfCheetah-v4,0,1000000
+1,20001,657.6288161064208,1000,VPG,HalfCheetah-v4,0,1000000
+2,20002,676.5806147163204,1000,VPG,HalfCheetah-v4,0,1000000
+3,20003,537.5873525887599,1000,VPG,HalfCheetah-v4,0,1000000
+4,20004,776.6273467644554,1000,VPG,HalfCheetah-v4,0,1000000

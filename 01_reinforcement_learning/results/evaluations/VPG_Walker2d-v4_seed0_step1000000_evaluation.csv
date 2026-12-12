@@ -1,0 +1,6 @@
+evaluation_episode,evaluation_seed,evaluation_return,episode_length,algorithm,environment,seed,steps
+0,20000,251.31922817773668,134,VPG,Walker2d-v4,0,1000000
+1,20001,248.2876327460529,132,VPG,Walker2d-v4,0,1000000
+2,20002,248.68883155238566,132,VPG,Walker2d-v4,0,1000000
+3,20003,248.6228352987795,132,VPG,Walker2d-v4,0,1000000
+4,20004,250.6668233899282,134,VPG,Walker2d-v4,0,1000000

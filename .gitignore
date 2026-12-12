@@ -33,3 +33,23 @@ tmp/
 temp/
 # New notebook/module runs stay separate from preserved submission artifacts
 cs778_outputs/
+# Local final-run artifacts include large checkpoints and frozen source snapshots.
+.venv-rl-final/
+.verification-inference/
+01_reinforcement_learning/results/final_experiments/
+MUJOCO_LOG.TXT
+
+# Assignment 1: publish only the minimal final submission; keep recovery files local.
+/01_reinforcement_learning/*
+!/01_reinforcement_learning/README.md
+!/01_reinforcement_learning/requirements.txt
+!/01_reinforcement_learning/cs778_rl_final.ipynb
+!/01_reinforcement_learning/report.pdf
+!/01_reinforcement_learning/results/
+/01_reinforcement_learning/results/*
+!/01_reinforcement_learning/results/plots/
+!/01_reinforcement_learning/results/evaluations/
+!/01_reinforcement_learning/results/videos/
+
+# Original Assignment 1 source archive stays local as recovery history.
+/230448_CS778_assignment/

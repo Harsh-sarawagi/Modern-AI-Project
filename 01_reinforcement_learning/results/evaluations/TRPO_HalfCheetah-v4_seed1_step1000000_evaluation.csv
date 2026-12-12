@@ -1,0 +1,6 @@
+evaluation_episode,evaluation_seed,evaluation_return,episode_length,algorithm,environment,seed,steps
+0,20000,2305.5552068671554,1000,TRPO,HalfCheetah-v4,1,1000000
+1,20001,2152.79216417801,1000,TRPO,HalfCheetah-v4,1,1000000
+2,20002,2252.3454948952585,1000,TRPO,HalfCheetah-v4,1,1000000
+3,20003,2067.276171557647,1000,TRPO,HalfCheetah-v4,1,1000000
+4,20004,2382.9735342621843,1000,TRPO,HalfCheetah-v4,1,1000000
